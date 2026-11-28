@@ -11,7 +11,7 @@
     "dev": "concurrently \"npm run server\" \"npm start\"",
     "install-all": "npm install && cd server && npm install"
   },
-  "proxy": "http://127.0.0.1:5001",
+  "proxy": "http://127.0.0.1:5000",
   "dependencies": {
     "@headlessui/react": "^1.7.17",
     "@heroicons/react": "^2.0.18",
@@ -29,6 +29,7 @@
     "react-dom": "^18.2.0",
     "react-router-dom": "^6.18.0",
     "react-scripts": "5.0.1",
+    "stack": "^0.1.0",
     "typescript": "^4.9.4",
     "web-vitals": "^2.1.4",
     "xlsx": "^0.18.5"
